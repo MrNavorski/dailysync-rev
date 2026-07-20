@@ -1048,15 +1048,19 @@ function-bind@^1.1.1:
   resolved "https://registry.npmmirror.com/function-bind/-/function-bind-1.1.1.tgz#a56899d3ea3c9bab874bb9773b7c5ede92f4895d"
   integrity sha512-yIovAzMX49sF8Yl58fSCWJ5svSLuaibPxXQJFLmBObTuCr0Mf1KiPopGM9NiFjiYBCbfaa2Fh6breQ6ANVTI0A==
 
-garmin-connect@^1.4.3:
-  version "1.5.1"
-  resolved "https://registry.npmmirror.com/garmin-connect/-/garmin-connect-1.5.1.tgz#58032d318a2f038f337cfb00cd02c8fb5dae2a45"
-  integrity sha512-FV1Mo3Uim9FlnT9jv7XiSrP3/A6nZMm8faX5uUD2boY+Gf6+VuNJZiVuFblfKamx02pFR3EtPXVTQ7AX5iy43g==
+garmin-connect@^1.6.2:
+  version "1.6.2"
+  resolved "https://registry.yarnpkg.com/garmin-connect/-/garmin-connect-1.6.2.tgz#80e1bbca107194be1d59fcdcd87ddb361dd29877"
+  integrity sha512-8QGeB3ZQTfaG1UZe1hd3CEOsaAozC1quG+CjX8yV0P6x+AyyWz4jqgIJ3MEK2NhDsxlXsF4jBOdpjUQubzmdFQ==
   dependencies:
     app-root-path "^3.1.0"
-    cloudscraper "^4.6.0"
-    qs "^6.11.0"
-    request "^2.88.2"
+    axios "^1.5.1"
+    crypto "^1.0.1"
+    form-data "^4.0.0"
+    lodash "^4.17.21"
+    luxon "^3.4.3"
+    oauth-1.0a "^2.2.6"
+    qs "^6.11.2"
 
 gauge@^3.0.0:
   version "3.0.2"
@@ -1975,7 +1979,7 @@ qs@6.11.0:
   dependencies:
     side-channel "^1.0.4"
 
-qs@^6.10.3, qs@^6.11.0, qs@^6.11.2, qs@^6.7.0:
+qs@^6.10.3, qs@^6.11.2, qs@^6.7.0:
   version "6.11.2"
   resolved "https://registry.npmmirror.com/qs/-/qs-6.11.2.tgz#64bea51f12c1f5da1bc01496f48ffcff7c69d7d9"
   integrity sha512-tDNIz22aBzCDxLtVH++VnTfzxlfeK5CbqohpSqpJgj1Wg/cQbStNAz3NuqCs5vV+pjBsK4x4pN9HlVh7rcYRiA==
