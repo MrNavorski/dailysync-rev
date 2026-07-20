@@ -25,7 +25,7 @@
     "decompress": "^4.2.1",
     "express": "^4.17.1",
     "form-data": "^4.0.0",
-    "garmin-connect": "^1.4.3",
+    "garmin-connect": "^1.6.2",
     "google-auth-library": "^8.0.2",
     "googleapis": "^100.0.0",
     "lodash": "^4.17.21",
